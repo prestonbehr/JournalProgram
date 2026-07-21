@@ -1,0 +1,14 @@
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\bin\Debug\net10.0\JournalProgram.exe
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\bin\Debug\net10.0\JournalProgram.deps.json
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\bin\Debug\net10.0\JournalProgram.runtimeconfig.json
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\bin\Debug\net10.0\JournalProgram.dll
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\bin\Debug\net10.0\JournalProgram.pdb
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\obj\Debug\net10.0\JournalProgram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\obj\Debug\net10.0\JournalProgram.AssemblyInfoInputs.cache
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\obj\Debug\net10.0\JournalProgram.AssemblyInfo.cs
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\obj\Debug\net10.0\JournalProgram.csproj.CoreCompileInputs.cache
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\obj\Debug\net10.0\JournalProgram.dll
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\obj\Debug\net10.0\refint\JournalProgram.dll
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\obj\Debug\net10.0\JournalProgram.pdb
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\obj\Debug\net10.0\JournalProgram.genruntimeconfig.cache
+C:\Users\soulo\Downloads\Scripting Stuff\JournalProgram\obj\Debug\net10.0\ref\JournalProgram.dll
